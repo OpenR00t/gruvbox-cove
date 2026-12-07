@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         Gruvbox Cove — GitHub
 @namespace    gruvbox-cove
-@version      1.0.2
+@version      1.0.3
 @description  Gruvbox dark, green accent, CaskaydiaCove interface and code, Cove Sans for READMEs, issues and comments. Set GitHub's theme to Dark default.
 @author       The Gruvbox Cove contributors
 @license      MIT
@@ -353,6 +353,7 @@
       --color-prettylights-syntax-entity-tag: #83a598;
       --color-prettylights-syntax-keyword: #d3869b;
       --color-prettylights-syntax-string: #b8bb26;
+      --color-prettylights-syntax-string-regexp: #d3869b;
       --color-prettylights-syntax-variable: #fe8019;
       --color-prettylights-syntax-invalid-illegal-text: #fb4934;
       --color-prettylights-syntax-invalid-illegal-bg: rgba(251, 73, 52, 0.15);
@@ -830,6 +831,7 @@
       --color-prettylights-syntax-entity-tag: #83a598;
       --color-prettylights-syntax-keyword: #d3869b;
       --color-prettylights-syntax-string: #b8bb26;
+      --color-prettylights-syntax-string-regexp: #d3869b;
       --color-prettylights-syntax-variable: #fe8019;
       --color-prettylights-syntax-invalid-illegal-text: #fb4934;
       --color-prettylights-syntax-invalid-illegal-bg: rgba(251, 73, 52, 0.15);
@@ -1309,6 +1311,7 @@
       --color-prettylights-syntax-entity-tag: #83a598;
       --color-prettylights-syntax-keyword: #d3869b;
       --color-prettylights-syntax-string: #b8bb26;
+      --color-prettylights-syntax-string-regexp: #d3869b;
       --color-prettylights-syntax-variable: #fe8019;
       --color-prettylights-syntax-invalid-illegal-text: #fb4934;
       --color-prettylights-syntax-invalid-illegal-bg: rgba(251, 73, 52, 0.15);
@@ -1786,6 +1789,7 @@
       --color-prettylights-syntax-entity-tag: #83a598;
       --color-prettylights-syntax-keyword: #d3869b;
       --color-prettylights-syntax-string: #b8bb26;
+      --color-prettylights-syntax-string-regexp: #d3869b;
       --color-prettylights-syntax-variable: #fe8019;
       --color-prettylights-syntax-invalid-illegal-text: #fb4934;
       --color-prettylights-syntax-invalid-illegal-bg: rgba(251, 73, 52, 0.15);
@@ -2263,6 +2267,7 @@
       --color-prettylights-syntax-entity-tag: #83a598;
       --color-prettylights-syntax-keyword: #d3869b;
       --color-prettylights-syntax-string: #b8bb26;
+      --color-prettylights-syntax-string-regexp: #d3869b;
       --color-prettylights-syntax-variable: #fe8019;
       --color-prettylights-syntax-invalid-illegal-text: #fb4934;
       --color-prettylights-syntax-invalid-illegal-bg: rgba(251, 73, 52, 0.15);
@@ -2742,6 +2747,7 @@
     --color-prettylights-syntax-entity-tag: #83a598;
     --color-prettylights-syntax-keyword: #d3869b;
     --color-prettylights-syntax-string: #b8bb26;
+    --color-prettylights-syntax-string-regexp: #d3869b;
     --color-prettylights-syntax-variable: #fe8019;
     --color-prettylights-syntax-invalid-illegal-text: #fb4934;
     --color-prettylights-syntax-invalid-illegal-bg: rgba(251, 73, 52, 0.15);
@@ -3258,6 +3264,7 @@
     --color-prettylights-syntax-entity-tag: #83a598;
     --color-prettylights-syntax-keyword: #d3869b;
     --color-prettylights-syntax-string: #b8bb26;
+    --color-prettylights-syntax-string-regexp: #d3869b;
     --color-prettylights-syntax-variable: #fe8019;
     --color-prettylights-syntax-invalid-illegal-text: #fb4934;
     --color-prettylights-syntax-invalid-illegal-bg: rgba(251, 73, 52, 0.15);
@@ -3439,6 +3446,256 @@
   [data-color-mode="light"][data-light-theme="light"] .TimelineItem-Badge path[d="M9.06 9.06a1.5 1.5 0 1 1-2.12-2.12 1.5 1.5 0 0 1 2.12 2.12Z"],
   [data-color-mode="dark"][data-dark-theme="light"] .TimelineItem-Badge path[d="M9.06 9.06a1.5 1.5 0 1 1-2.12-2.12 1.5 1.5 0 0 1 2.12 2.12Z"] {
     fill: #282828;
+  }
+}
+@-moz-document domain("docs.github.com") {
+  [data-color-mode="dark"],
+  [data-color-mode="light"][data-light-theme="dark"] {
+    --brand-color-canvas-default: #282828;
+    --brand-color-canvas-inset: #1d2021;
+    --brand-color-canvas-invert: #ebdbb2;
+    --brand-color-canvas-muted: #1d2021;
+    --brand-color-canvas-overlay: #3c3836;
+    --brand-color-canvas-subtle: rgba(184, 187, 38, 0.1);
+    --brand-color-text-default: #ebdbb2;
+    --brand-color-text-muted: #bdae93;
+    --brand-color-text-onEmphasis: #282828;
+    --brand-color-text-emphasized: #b8bb26;
+    --brand-color-text-link-rest: #b8bb26;
+    --brand-color-text-link-pressed: rgba(184, 187, 38, 0.8);
+    --brand-color-text-danger: #fb4934;
+    --brand-color-accent-primary: #b8bb26;
+    --brand-color-accent-secondary: #fabd2f;
+    --brand-color-border-default: #665c54;
+    --brand-color-border-muted: #3c3836;
+    --brand-color-border-subtle: #504945;
+    --brand-color-focus: #b8bb26;
+    --brand-color-success-fg: #b8bb26;
+    --brand-color-success-emphasis: #b8bb26;
+    --brand-color-success-muted: rgba(184, 187, 38, 0.3);
+    --brand-color-success-subtle: rgba(184, 187, 38, 0.15);
+    --brand-color-danger-fg: #fb4934;
+    --brand-color-danger-emphasis: #fb4934;
+    --brand-color-danger-muted: rgba(251, 73, 52, 0.3);
+    --brand-color-danger-subtle: rgba(251, 73, 52, 0.15);
+    --brand-color-neutral-emphasisPlus: #ebdbb2;
+    --brand-color-neutral-emphasis: #928374;
+    --brand-color-neutral-muted: #504945;
+    --brand-color-neutral-subtle: #3c3836;
+    --brand-button-primary-bgColor-rest: #b8bb26;
+    --brand-button-primary-bgColor-hover: rgba(184, 187, 38, 0.8);
+    --brand-button-primary-bgColor-active: rgba(184, 187, 38, 0.8);
+    --brand-button-primary-bgColor-disabled: #504945;
+    --brand-button-primary-borderColor-active: rgba(184, 187, 38, 0.8);
+    --brand-button-primary-fgColor-rest: #282828;
+    --brand-button-primary-fgColor-disabled: #928374;
+    --brand-button-secondary-bgColor-rest: #3c3836;
+    --brand-button-secondary-bgColor-hover: #504945;
+    --brand-button-secondary-bgColor-active: #665c54;
+    --brand-button-secondary-borderColor-rest: #504945;
+    --brand-button-secondary-borderColor-hover: #665c54;
+    --brand-button-secondary-borderColor-active: #665c54;
+    --brand-button-secondary-fgColor-disabled: #928374;
+    --brand-button-subtle-bgColor-hover: #3c3836;
+    --brand-button-subtle-bgColor-active: #504945;
+    --brand-button-subtle-borderColor-rest: #504945;
+    --brand-button-subtle-borderColor-hover: #665c54;
+    --brand-button-subtle-borderColor-active: #665c54;
+    --brand-button-subtle-fgColor-disabled: #928374;
+    --brand-SubdomainNavBar-canvas-default: rgba(40, 40, 40, 0.5);
+    --brand-SubdomainNavBar-canvas-overflow-default: #3c3836;
+    --brand-SubdomainNavBar-canvas-overflow-hover: #504945;
+    --brand-SubdomainNavBar-fg-overflow-default: #ebdbb2;
+    --brand-SubdomainNavBar-color-link-bgColor: #3c3836;
+    --brand-SubdomainNavBar-border-nav-default: #7c6f64;
+    --brand-SubdomainNavBar-border-nav-pressed: #ebdbb2;
+    --brand-SubdomainNavBar-border-button-hover: #ebdbb2;
+    --brand-ActionMenu-color-item-hover: #3c3836;
+    --brand-ActionMenu-color-scrollbar-thumb-bg: #665c54;
+    --brand-breadcrumbs-separator-borderColor: #928374;
+    --brand-footer-borderColor: #b8bb26;
+    --brand-footer-backToTop-borderColor-rest: #504945;
+    --brand-footer-backToTop-borderColor-hover: #665c54;
+    --brand-footer-backToTop-borderColor-active: #665c54;
+    --brand-footer-backToTop-bgColor-hover: #3c3836;
+    --brand-footer-backToTop-bgColor-active: #504945;
+    --brand-footer-socialIcon-restFilter: brightness(0) saturate(100%) invert(66%) sepia(17%) saturate(361%) hue-rotate(355deg) brightness(91%) contrast(90%);
+    --brand-footer-socialIcon-hoverFilter: brightness(0) saturate(100%) invert(93%) sepia(12%) saturate(560%) hue-rotate(331deg) brightness(97%);
+    --brand-control-color-border-default: #665c54;
+    --brand-control-color-border-disabled: #504945;
+    --brand-control-color-canvas-disabled: #1d2021;
+    --brand-control-color-fg-disabled: #928374;
+    --brand-control-color-focus: #b8bb26;
+    --brand-control-checkbox-bg-default: #3c3836;
+    --brand-control-checkbox-bg-checked: #b8bb26;
+    --brand-control-checkbox-bg-checked-hover: rgba(184, 187, 38, 0.8);
+    --brand-control-checkbox-bg-indeterminate-hover: rgba(184, 187, 38, 0.8);
+    --brand-control-checkbox-fg-checked: #282828;
+    --brand-control-checkbox-border-hover: #7c6f64;
+    --brand-control-checkbox-border-checked: #b8bb26;
+    --brand-control-checkbox-border-checked-hover: rgba(184, 187, 38, 0.8);
+    --brand-control-checkbox-border-indeterminate-hover: rgba(184, 187, 38, 0.8);
+    --brand-Token-bgColor-default: #3c3836;
+    --brand-Token-bgColor-accent: #b8bb26;
+    --brand-Token-bgColor-hover-default: #504945;
+    --brand-Token-bgColor-hover-accent: rgba(184, 187, 38, 0.8);
+    --brand-Token-bgColor-hover-outline: #3c3836;
+    --brand-Token-bgColor-hover-invisible: #3c3836;
+    --brand-Token-fgColor-accent: #282828;
+    --brand-Tooltip-color-default: #282828;
+  }
+  [data-color-mode="dark"] [class*="Token-module__Token"],
+  [data-color-mode="light"][data-light-theme="dark"] [class*="Token-module__Token"],
+  [data-color-mode="dark"] [class*="prc-Button-ButtonBase"],
+  [data-color-mode="light"][data-light-theme="dark"] [class*="prc-Button-ButtonBase"] {
+    --brand-color-text-muted: #ebdbb2;
+    --fgColor-muted: #ebdbb2;
+  }
+  [data-color-mode="dark"] .hljs-link,
+  [data-color-mode="light"][data-light-theme="dark"] .hljs-link {
+    color: #83a598;
+  }
+  [data-color-mode="dark"] [class*="Banner_default__"],
+  [data-color-mode="light"][data-light-theme="dark"] [class*="Banner_default__"] {
+    --banner-bg: #282828;
+    --banner-border: #83a598;
+    --banner-fg: #ebdbb2;
+  }
+  [data-color-mode="dark"] [class*="Banner_warning__"],
+  [data-color-mode="light"][data-light-theme="dark"] [class*="Banner_warning__"] {
+    --banner-bg: #282828;
+    --banner-border: #fabd2f;
+    --banner-fg: #ebdbb2;
+  }
+  [data-color-mode="dark"] [class*="Banner_danger__"],
+  [data-color-mode="light"][data-light-theme="dark"] [class*="Banner_danger__"] {
+    --banner-bg: #282828;
+    --banner-border: #fb4934;
+    --banner-fg: #ebdbb2;
+  }
+  [data-color-mode="light"],
+  [data-color-mode="dark"][data-dark-theme="light"] {
+    --brand-color-canvas-default: #282828;
+    --brand-color-canvas-inset: #1d2021;
+    --brand-color-canvas-invert: #ebdbb2;
+    --brand-color-canvas-muted: #1d2021;
+    --brand-color-canvas-overlay: #3c3836;
+    --brand-color-canvas-subtle: rgba(184, 187, 38, 0.1);
+    --brand-color-text-default: #ebdbb2;
+    --brand-color-text-muted: #bdae93;
+    --brand-color-text-onEmphasis: #282828;
+    --brand-color-text-emphasized: #b8bb26;
+    --brand-color-text-link-rest: #b8bb26;
+    --brand-color-text-link-pressed: rgba(184, 187, 38, 0.8);
+    --brand-color-text-danger: #fb4934;
+    --brand-color-accent-primary: #b8bb26;
+    --brand-color-accent-secondary: #fabd2f;
+    --brand-color-border-default: #665c54;
+    --brand-color-border-muted: #3c3836;
+    --brand-color-border-subtle: #504945;
+    --brand-color-focus: #b8bb26;
+    --brand-color-success-fg: #b8bb26;
+    --brand-color-success-emphasis: #b8bb26;
+    --brand-color-success-muted: rgba(184, 187, 38, 0.3);
+    --brand-color-success-subtle: rgba(184, 187, 38, 0.15);
+    --brand-color-danger-fg: #fb4934;
+    --brand-color-danger-emphasis: #fb4934;
+    --brand-color-danger-muted: rgba(251, 73, 52, 0.3);
+    --brand-color-danger-subtle: rgba(251, 73, 52, 0.15);
+    --brand-color-neutral-emphasisPlus: #ebdbb2;
+    --brand-color-neutral-emphasis: #928374;
+    --brand-color-neutral-muted: #504945;
+    --brand-color-neutral-subtle: #3c3836;
+    --brand-button-primary-bgColor-rest: #b8bb26;
+    --brand-button-primary-bgColor-hover: rgba(184, 187, 38, 0.8);
+    --brand-button-primary-bgColor-active: rgba(184, 187, 38, 0.8);
+    --brand-button-primary-bgColor-disabled: #504945;
+    --brand-button-primary-borderColor-active: rgba(184, 187, 38, 0.8);
+    --brand-button-primary-fgColor-rest: #282828;
+    --brand-button-primary-fgColor-disabled: #928374;
+    --brand-button-secondary-bgColor-rest: #3c3836;
+    --brand-button-secondary-bgColor-hover: #504945;
+    --brand-button-secondary-bgColor-active: #665c54;
+    --brand-button-secondary-borderColor-rest: #504945;
+    --brand-button-secondary-borderColor-hover: #665c54;
+    --brand-button-secondary-borderColor-active: #665c54;
+    --brand-button-secondary-fgColor-disabled: #928374;
+    --brand-button-subtle-bgColor-hover: #3c3836;
+    --brand-button-subtle-bgColor-active: #504945;
+    --brand-button-subtle-borderColor-rest: #504945;
+    --brand-button-subtle-borderColor-hover: #665c54;
+    --brand-button-subtle-borderColor-active: #665c54;
+    --brand-button-subtle-fgColor-disabled: #928374;
+    --brand-SubdomainNavBar-canvas-default: rgba(40, 40, 40, 0.5);
+    --brand-SubdomainNavBar-canvas-overflow-default: #3c3836;
+    --brand-SubdomainNavBar-canvas-overflow-hover: #504945;
+    --brand-SubdomainNavBar-fg-overflow-default: #ebdbb2;
+    --brand-SubdomainNavBar-color-link-bgColor: #3c3836;
+    --brand-SubdomainNavBar-border-nav-default: #7c6f64;
+    --brand-SubdomainNavBar-border-nav-pressed: #ebdbb2;
+    --brand-SubdomainNavBar-border-button-hover: #ebdbb2;
+    --brand-ActionMenu-color-item-hover: #3c3836;
+    --brand-ActionMenu-color-scrollbar-thumb-bg: #665c54;
+    --brand-breadcrumbs-separator-borderColor: #928374;
+    --brand-footer-borderColor: #b8bb26;
+    --brand-footer-backToTop-borderColor-rest: #504945;
+    --brand-footer-backToTop-borderColor-hover: #665c54;
+    --brand-footer-backToTop-borderColor-active: #665c54;
+    --brand-footer-backToTop-bgColor-hover: #3c3836;
+    --brand-footer-backToTop-bgColor-active: #504945;
+    --brand-footer-socialIcon-restFilter: brightness(0) saturate(100%) invert(66%) sepia(17%) saturate(361%) hue-rotate(355deg) brightness(91%) contrast(90%);
+    --brand-footer-socialIcon-hoverFilter: brightness(0) saturate(100%) invert(93%) sepia(12%) saturate(560%) hue-rotate(331deg) brightness(97%);
+    --brand-control-color-border-default: #665c54;
+    --brand-control-color-border-disabled: #504945;
+    --brand-control-color-canvas-disabled: #1d2021;
+    --brand-control-color-fg-disabled: #928374;
+    --brand-control-color-focus: #b8bb26;
+    --brand-control-checkbox-bg-default: #3c3836;
+    --brand-control-checkbox-bg-checked: #b8bb26;
+    --brand-control-checkbox-bg-checked-hover: rgba(184, 187, 38, 0.8);
+    --brand-control-checkbox-bg-indeterminate-hover: rgba(184, 187, 38, 0.8);
+    --brand-control-checkbox-fg-checked: #282828;
+    --brand-control-checkbox-border-hover: #7c6f64;
+    --brand-control-checkbox-border-checked: #b8bb26;
+    --brand-control-checkbox-border-checked-hover: rgba(184, 187, 38, 0.8);
+    --brand-control-checkbox-border-indeterminate-hover: rgba(184, 187, 38, 0.8);
+    --brand-Token-bgColor-default: #3c3836;
+    --brand-Token-bgColor-accent: #b8bb26;
+    --brand-Token-bgColor-hover-default: #504945;
+    --brand-Token-bgColor-hover-accent: rgba(184, 187, 38, 0.8);
+    --brand-Token-bgColor-hover-outline: #3c3836;
+    --brand-Token-bgColor-hover-invisible: #3c3836;
+    --brand-Token-fgColor-accent: #282828;
+    --brand-Tooltip-color-default: #282828;
+  }
+  [data-color-mode="light"] [class*="Token-module__Token"],
+  [data-color-mode="dark"][data-dark-theme="light"] [class*="Token-module__Token"],
+  [data-color-mode="light"] [class*="prc-Button-ButtonBase"],
+  [data-color-mode="dark"][data-dark-theme="light"] [class*="prc-Button-ButtonBase"] {
+    --brand-color-text-muted: #ebdbb2;
+    --fgColor-muted: #ebdbb2;
+  }
+  [data-color-mode="light"] .hljs-link,
+  [data-color-mode="dark"][data-dark-theme="light"] .hljs-link {
+    color: #83a598;
+  }
+  [data-color-mode="light"] [class*="Banner_default__"],
+  [data-color-mode="dark"][data-dark-theme="light"] [class*="Banner_default__"] {
+    --banner-bg: #282828;
+    --banner-border: #83a598;
+    --banner-fg: #ebdbb2;
+  }
+  [data-color-mode="light"] [class*="Banner_warning__"],
+  [data-color-mode="dark"][data-dark-theme="light"] [class*="Banner_warning__"] {
+    --banner-bg: #282828;
+    --banner-border: #fabd2f;
+    --banner-fg: #ebdbb2;
+  }
+  [data-color-mode="light"] [class*="Banner_danger__"],
+  [data-color-mode="dark"][data-dark-theme="light"] [class*="Banner_danger__"] {
+    --banner-bg: #282828;
+    --banner-border: #fb4934;
+    --banner-fg: #ebdbb2;
   }
 }
 @-moz-document url-prefix("https://viewscreen.githubusercontent.com/markdown/mermaid") {
