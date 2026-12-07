@@ -28,7 +28,10 @@ for site in ("github", "youtube", "duckduckgo", "twitch"):
     less = re.sub(r'@import url\("https://[^"]*"\);', '', less)   # external stylesheets (e.g. pygments colors) aren't used
     prep = HERE / f"{site}.prep.less"
     prep.write_text((HERE / "shim.less").read_text() + less)
-    css = subprocess.run(f'npx --yes less@4.2.0 "{prep}"', capture_output=True, text=True, shell=True, check=True).stdout
+    res = subprocess.run(f'npx --yes less@4.2.0 "{prep}"', capture_output=True, text=True, shell=True)
+    if res.returncode:
+        raise SystemExit(f"less failed for {site}:\n{res.stderr}")   # usually a variable the shim doesn't define yet
+    css = res.stdout
     css = re.sub(r'[ \t]*/\*.*?\*/[ \t]*\n?', '', css, flags=re.S)   # drop upstream comments
     if site == "github":
         css = remap(css)
